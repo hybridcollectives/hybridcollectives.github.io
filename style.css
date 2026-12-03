@@ -202,3 +202,4 @@ html[lang=zh-CN] .lab-main .lab-none{font-style:normal}
 }
 @media(max-width:360px){.lab-header nav > div#site-links a{font-size:14px}}
 @media(max-width:340px){.lab-header nav > div#site-links{gap:6px!important}.lab-header nav > div#site-links a{font-size:13px}}
+.lang-switch button,:root[data-theme=dark] .lang-switch button{line-height:18px;padding-top:5px;padding-bottom:5px}
