@@ -189,3 +189,16 @@ html[lang=zh-CN] .lab-main .lab-none{font-style:normal}
 .lang-switch button[data-lang=zh]{font-size:13.25px}
 @media(max-width:780px){.lang-switch button[data-lang=zh]{font-size:12.75px}}
 .lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:37px}@media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:34px}}
+/* Mobile: show the lab sections in a second row instead of a Menu button */
+@media(max-width:780px){
+.lab-header #menu-toggle{display:none!important}
+.lab-header nav{flex-wrap:wrap!important;row-gap:2px!important;padding:8px 16px 0!important}
+.lab-header nav .lab-brand{margin-right:auto;order:-2}
+.lab-header nav > div#site-links{display:flex!important;position:static;order:10;flex-basis:100%;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;padding:2px 0 0;background:none;border:0;box-shadow:none;margin-top:2px}
+.lab-header nav > div#site-links a{padding:8px 0 10px!important;font-size:15px;position:relative;white-space:nowrap}
+.lab-header nav > div#site-links a[aria-current]:after{width:auto;right:0}
+.lab-header nav > div#site-links .lab-home-link{border-left:0;padding-left:0!important;margin-left:0}
+:root[data-theme=dark] .lab-header nav > div#site-links{background:none}
+}
+@media(max-width:360px){.lab-header nav > div#site-links a{font-size:14px}}
+@media(max-width:340px){.lab-header nav > div#site-links{gap:6px!important}.lab-header nav > div#site-links a{font-size:13px}}
