@@ -203,3 +203,13 @@ html[lang=zh-CN] .lab-main .lab-none{font-style:normal}
 @media(max-width:360px){.lab-header nav > div#site-links a{font-size:14px}}
 @media(max-width:340px){.lab-header nav > div#site-links{gap:6px!important}.lab-header nav > div#site-links a{font-size:13px}}
 .lang-switch button,:root[data-theme=dark] .lang-switch button{line-height:18px;padding-top:5px;padding-bottom:5px}
+/* Mobile: one-row top bar like the personal site (no logo, no Hao Cui link) */
+@media(max-width:780px){
+.lab-header nav{flex-wrap:nowrap!important;padding:8px 12px!important;gap:8px!important;justify-content:flex-start!important;align-items:center!important}
+.lab-header nav .lab-brand,.lab-header nav > div#site-links .lab-home-link{display:none!important}
+.lab-header nav > div#site-links{order:0;flex:1 1 auto;flex-basis:auto;flex-wrap:nowrap!important;justify-content:flex-start!important;gap:10px!important;padding:0;margin:0;min-width:0}
+.lab-header nav > div#site-links a{font-size:15px;padding:8px 0!important}
+.lab-header nav #theme-toggle{order:1;margin-left:auto;width:30px;min-width:30px;padding:0;justify-content:center}
+.lab-header nav .lang-switch{order:2}}
+@media(max-width:375px){.lab-header nav{padding:8px 10px!important}.lab-header nav > div#site-links{gap:9px!important}.lab-header nav > div#site-links a{font-size:14px}}
+@media(max-width:340px){.lab-header nav{gap:6px!important;padding:8px 8px!important}.lab-header nav > div#site-links{gap:5px!important}.lab-header nav > div#site-links a{font-size:12px}}
