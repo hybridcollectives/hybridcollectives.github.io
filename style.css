@@ -175,3 +175,6 @@ html[lang=zh-CN] .lab-main .lab-none{font-style:normal}
 :root[data-theme=dark] .lab-main .lab-methods-label{color:#aabbbf}
 .lab-main #approach .lab-methods{margin-top:0;text-align:left}.lab-main #approach .lab-methods ul{justify-content:flex-start}
 .lab-main #about.lab-sec{margin-bottom:0}.lab-main .lab-sec > p:last-child{margin-bottom:0}.lab-main #research.lab-sec{padding-top:0}
+/* Language switch: two equal halves */
+.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:54px;text-align:center;justify-content:center}
+@media(max-width:780px){.lang-switch button,:root[data-theme=dark] .lang-switch button{min-width:48px}}
